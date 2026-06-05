@@ -1,0 +1,8 @@
+{
+  "crons": [
+    {
+      "path": "/api/email/recap-hebdo",
+      "schedule": "0 6 * * 1"
+    }
+  ]
+}
